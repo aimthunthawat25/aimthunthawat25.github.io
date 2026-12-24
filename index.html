@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thunthawat Chaikham (ธันธวัส ไชยคำ) | Portfolio</title>
+<meta name="description" content="Portfolio of Thunthawat Chaikham (ธันธวัส ไชยคำ), who specializes in using AI and building websites.">
+<meta name="theme-color" content="#040d1f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23040d1f'/%3E%3Cg fill='%2338c6ff'%3E%3Ccircle cx='10' cy='10' r='5'/%3E%3Ccircle cx='22' cy='10' r='3'/%3E%3Ccircle cx='10' cy='22' r='3'/%3E%3Ccircle cx='22' cy='22' r='6'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@400;600&family=Noto+Sans+Thai:wdth,wght@62.5..100,100..900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <button class="mark" type="button" data-go="0"></button>
+  <nav></nav>
+  <div class="lang" role="group" aria-label="Language / ภาษา"><button type="button" lang="en" data-lang="en">EN</button><button type="button" lang="th" data-lang="th">ไทย</button></div>
+</header>
+
+<main id="chapters"></main>
+
+<button class="next" type="button"><span></span>
+  <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M4 12h15M13 5.5 19.5 12 13 18.5" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>
+</button>
+
+<div class="photo-tool" hidden>
+  <label>ใส่รูปหน้าคุณ<input type="file" accept="image/*"></label>
+  <button type="button" hidden>ดาวน์โหลด photo.js</button>
+</div>
+
+<dialog class="sheet" aria-labelledby="sheet-title"></dialog>
+<dialog class="viewer" aria-labelledby="cert-title">
+  <div class="viewer-bar"><h2 id="cert-title"></h2><button class="close" type="button"></button></div>
+  <div class="pane"><img alt="" draggable="false">
+    <div class="zoom"><button type="button" data-zoom="-1">−</button><button type="button" data-zoom="0">100%</button><button type="button" data-zoom="1">+</button></div>
+  </div>
+  <div class="viewer-nav"><button type="button" data-turn="-1"></button><span></span><button type="button" data-turn="1"></button></div>
+</dialog>
+<noscript>Please turn on JavaScript to see this site. / เว็บนี้ต้องเปิด JavaScript เพื่อแสดงเนื้อหา</noscript>
+
+<script src="content.js"></script>
+<script src="photo.js"></script>
+<script src="shapes.js"></script>
+<script src="stage.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
